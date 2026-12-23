@@ -87,7 +87,6 @@ data class Device(val ip:String)
   }
  }
 } }
-}
 
 @Composable fun Access(ctx:Context,net:Net,devices:List<Device>){
  val prefs= remember{securePrefs(ctx)}; var user by remember{mutableStateOf(prefs.getString("u","")?:"")}; var pass by remember{mutableStateOf(prefs.getString("p","")?:"")}; var msg by remember{mutableStateOf("Credentials remain encrypted on this phone; NetControl does not send them automatically.")}
